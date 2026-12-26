@@ -17,3 +17,5 @@ EBWebView/
 
 # 根目录成品 exe 需入库（很多用户只在代码区找文件，不看 Release）
 !/exeify.exe
+# 只放行自维护 Skill 的内置打包器，其他生成的 exe 仍忽略
+!/skill/bukenglaoshi-exeify-web2exe/exeify.exe

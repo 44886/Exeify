@@ -1,8 +1,9 @@
 ---
-name: exeify-web2exe
+name: bukenglaoshi-exeify-web2exe
 description: "把网页打包成 Windows exe 的技能。当用户想把「一个本地 HTML/CSS/JS 网页文件夹」或「一个在线网址」打包成可双击运行、免安装的独立 Windows .exe（用系统自带 WebView2 渲染，终端用户无需装任何东西）时使用；可设置窗口标题/尺寸/全屏、程序图标、启动页、源码保护等；还能**同时输出安卓 APK**（把同一个网页做成安卓 App，免 Android SDK）。仅 Windows 运行打包器。 | Use when the user wants to package a website — a local HTML/CSS/JS folder or an online URL — into a standalone, double-click-to-run Windows .exe (rendered via the system WebView2, no install for end users); supports window title/size/fullscreen, app icon, splash screen, and source protection; can also output an Android APK from the same website (no Android SDK needed). Packer runs on Windows only. | 触发/Triggers: 打包成exe、网页打包、网页转exe、把网址做成桌面程序、把文件夹做成exe、package website to exe、turn HTML folder into a desktop app、website to exe、网页转apk、打包成安卓app、把网页做成安卓应用、website to apk、web to android app。"
 license: Apache-2.0
-compatibility: "Windows only. The bundled exeify.exe is a Windows executable; packed apps rely on WebView2, which is built into Windows 10/11. Not usable on macOS or Linux."
+metadata:
+  compatibility: "Windows only. The bundled exeify.exe is a Windows executable; packed apps rely on WebView2, which is built into Windows 10/11. Not usable on macOS or Linux."
 ---
 
 # Exeify 网页打包器（把网页/网址打包成 Windows exe）
@@ -54,7 +55,7 @@ exeify.exe pack --url <网址>   --out <app.exe> [--apk <app.apk>] [选项...]
 | `--entry <文件>` | 本地入口文件（仅 --local）；exe 与 APK 都按它当首页 | index.html |
 | `--title <文字>` | 窗口标题 / 安卓应用名 | **自动取入口页的 `<title>`**，取不到才用 App |
 | `--width <数字>` / `--height <数字>` | 窗口宽 / 高 | 1024 / 720 |
-| `--window <模式>` | 启动状态 normal\|maximized\|fullscreen | normal |
+| `--window <模式>` | 启动状态 normal\|maximized\|fullscreen；Windows 全屏时 `Esc` 恢复窗口，`Alt+F4` 关闭当前窗口 | normal |
 | `--no-resizable` | 禁止缩放窗口 | 允许 |
 | `--icon <路径>` | 窗口与 exe 图标（.ico/.png） | 默认图标 |
 | `--splash <图片>` | 启动图（.png/.jpg），消除白屏 | 无 |

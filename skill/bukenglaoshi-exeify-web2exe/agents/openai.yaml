@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exeify 网页打包器"
+  short_description: "把本地网页目录或在线网址打包成 Windows EXE，也可同时输出安卓 APK"
+  default_prompt: "请用 $bukenglaoshi-exeify-web2exe 把这个网页目录打包成全屏启动的 Windows EXE。"
